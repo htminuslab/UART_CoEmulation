@@ -1,0 +1,1899 @@
+m255
+K4
+z2
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dH:/drum/Efinix/efinix_lib
+vEFX_ADD
+Z0 2H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_add.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_comb4.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram10.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram_5k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp12.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp24.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp48.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ff.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_gbufce.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_lut4.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_mult.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram10.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_10k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_5k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_srl8.v
+Z1 !s110 1752333557
+!i10b 1
+!s100 jg1PMlW:^SYZ[CXKFe^nc2
+I3?Ii;8bm^3R7k@cHm_oTh1
+Z2 dH:/simlib/Efinix
+Z3 w1746656152
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_add.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_add.v
+!i122 39
+L0 16 41
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 OL;L;2025.1;82
+r1
+!s85 0
+31
+Z6 !s108 1752333557.000000
+Z7 !s107 H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_srl8.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_5k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_10k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram10.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_mult.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_lut4.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_gbufce.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ff.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp48.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp24.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp12.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram_5k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram10.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_comb4.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_add.v|
+Z8 !s90 -quiet|-work|Efinix|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_add.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_comb4.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram10.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram_5k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp12.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp24.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp48.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ff.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_gbufce.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_lut4.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_mult.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram10.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_10k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_5k.v|H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_srl8.v|
+!i113 0
+Z9 o-quiet -work Efinix -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 tCvgOpt 0 defaultOptions 1085216056
+n@e@f@x_@a@d@d
+vEFX_CLKMUX_V1
+Z11 2H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKMUX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKOUT.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR16_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR32_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_FPLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/efx_glbl.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_H264_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IDDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IOREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IO_BUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_CTRL.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_BIDIR_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_ODDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V3.v
+R1
+!i10b 1
+!s100 =bUn^?oC?WI;>]:a@gCha1
+IYlA_ATBlZUCEh_UBnDXan3
+R2
+Z12 w1746656192
+Z13 8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKMUX_V1.v
+Z14 FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKMUX_V1.v
+!i122 40
+L0 28 54
+R4
+R5
+r1
+!s85 0
+31
+R6
+!s107 H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_ODDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_BIDIR_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_CTRL.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IO_BUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IOREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IDDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_H264_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/efx_glbl.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_FPLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR32_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR16_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKOUT.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKMUX_V1.v|
+Z15 !s90 -quiet|-work|Efinix|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKMUX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKOUT.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR16_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR32_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_FPLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/efx_glbl.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_H264_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IDDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IOREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IO_BUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_CTRL.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_BIDIR_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_ODDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V3.v|
+!i113 0
+R9
+R10
+n@e@f@x_@c@l@k@m@u@x_@v1
+vEFX_CLKOUT
+R11
+R1
+!i10b 1
+!s100 D;QX7n^=N4CV3C7nX97=L3
+IHZ=0`[nPOJLTaKXU9^7`o3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKOUT.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKOUT.v
+R13
+R14
+!i122 40
+L0 16 24
+R4
+R5
+r1
+!s85 0
+31
+R6
+Z16 !s107 H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_ODDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_LN_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_BIDIR_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_CTRL.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IO_BUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IOREG.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IDDIO.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IBUF.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_H264_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V3.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V2.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/efx_glbl.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_FPLL_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR32_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR16_V1.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKOUT.v|H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_CLKMUX_V1.v|
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@c@l@k@o@u@t
+vEFX_COMB4
+R0
+R1
+!i10b 1
+!s100 ob5<Ygh3e]<5iIihK@4;T2
+Ija7mJ`h:BMUEmh3F15P@L2
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_comb4.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_comb4.v
+!i122 39
+L0 16 116
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@c@o@m@b4
+vEFX_DDR16_V1
+R11
+R1
+!i10b 1
+!s100 2`nf]U2<b_k?MXFPPei<c1
+IX<`1T7`0T:mYJFog_c@fJ0
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR16_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR16_V1.v
+!i122 40
+L0 26 84
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@d@d@r16_@v1
+vEFX_DDR32_V1
+R11
+R1
+!i10b 1
+!s100 W<Fb8>W8UGTBee6gQf?603
+IohKZ:0J=cLoi25n4dj3Pe3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR32_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_DDR32_V1.v
+!i122 40
+L0 26 86
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@d@d@r32_@v1
+vEFX_DPRAM10
+R0
+R1
+!i10b 1
+!s100 Zn5H08ULZbfQD1:iHalXb1
+IXeE5M5P6Ooj9ec6ZMJJIG0
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram10.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram10.v
+!i122 39
+L0 34 500
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@p@r@a@m10
+vEFX_DPRAM_5K
+R0
+R1
+!i10b 1
+!s100 UgL4l<cQzKUPfzDRO[_RL2
+I>Mz7]eg7L=45NFP8g62gA0
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram_5k.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dpram_5k.v
+!i122 39
+L0 34 348
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@p@r@a@m_5@k
+vEFX_DSP12
+R0
+R1
+!i10b 1
+!s100 A`5_JD^Qi1FV7kW3LgLY50
+IZNQ`FZ?k`[YW56BC8DVg73
+R2
+R3
+Z17 8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp12.v
+Z18 FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp12.v
+!i122 39
+Z19 L0 22 195
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p12
+vEFX_DSP12_add_sub
+R0
+R1
+!i10b 1
+!s100 bMJ4;hLemMTPRa[azCK`71
+IIndTjLGo12d3lc_61d@1[3
+R2
+R3
+R17
+R18
+!i122 39
+Z20 L0 309 39
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p12_add_sub
+vEFX_DSP12_extender
+R0
+R1
+!i10b 1
+!s100 aL=RG[09U^kY7L9Rgbcz=3
+I<dYn]:3i_oAagihYNa8eT1
+R2
+R3
+R17
+R18
+!i122 39
+Z21 L0 267 21
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p12_extender
+vEFX_DSP12_mult
+R0
+R1
+!i10b 1
+!s100 RFK73g`6klNQ6YB0THA6>3
+ID[zCzD9z@FOTgz07T<nP61
+R2
+R3
+R17
+R18
+!i122 39
+Z22 L0 246 20
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p12_mult
+vEFX_DSP12_pipe
+R0
+R1
+!i10b 1
+!s100 9HH2Yil`lmC=C1Y_AVPe?0
+I[>1InIZ09IhDZfe1H`ie60
+R2
+R3
+R17
+R18
+!i122 39
+Z23 L0 218 27
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p12_pipe
+vEFX_DSP12_shifter
+R0
+R1
+!i10b 1
+!s100 h9V5eT;?nW3XT1jmT3n_a1
+IH80=4mCaK3A]YN??B]X241
+R2
+R3
+R17
+R18
+!i122 39
+Z24 L0 289 19
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p12_shifter
+vEFX_DSP24
+R0
+R1
+!i10b 1
+!s100 ^Ia;=G<Kj;@OGh;kzIhL?3
+IH;iT`bIX5X=ce0fm>ZNHn2
+R2
+R3
+Z25 8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp24.v
+Z26 FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp24.v
+!i122 39
+R19
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p24
+vEFX_DSP24_add_sub
+R0
+R1
+!i10b 1
+!s100 bN9zQ?LA0Y=DO[FG^cjOH2
+IVcVY94<O534Hc>[ZHeKVZ0
+R2
+R3
+R25
+R26
+!i122 39
+R20
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p24_add_sub
+vEFX_DSP24_extender
+R0
+R1
+!i10b 1
+!s100 If0J:E^@gTK]Ef9Vzg]dQ2
+I3nVRfRTPL3^hH0kcnSMaT0
+R2
+R3
+R25
+R26
+!i122 39
+R21
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p24_extender
+vEFX_DSP24_mult
+R0
+R1
+!i10b 1
+!s100 B@:X1R0cnRQ?@fS7alK>n2
+I<V5z6i:en<bP0_Y6m7ln`1
+R2
+R3
+R25
+R26
+!i122 39
+R22
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p24_mult
+vEFX_DSP24_pipe
+R0
+R1
+!i10b 1
+!s100 8:Wic3DA3NVDWD7AlWB@n1
+I4H39I]^fY;l3<ClbWMZ:53
+R2
+R3
+R25
+R26
+!i122 39
+R23
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p24_pipe
+vEFX_DSP24_shifter
+R0
+R1
+!i10b 1
+!s100 zAn08VGY4j6WP;3W7F]5o0
+IhmJ2Ed<4P_hk;]:nz1o@G1
+R2
+R3
+R25
+R26
+!i122 39
+R24
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p24_shifter
+vEFX_DSP48
+R0
+R1
+!i10b 1
+!s100 n``_F78L=b86=dBjQi^dV1
+I7L5MY:jQSNPQ`<5S9ADe73
+R2
+R3
+Z27 8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp48.v
+Z28 FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_dsp48.v
+!i122 39
+L0 26 213
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48
+vEFX_DSP48_add_sub
+R0
+R1
+!i10b 1
+!s100 mFi8zoZ?I0@2P<OK^FYDC2
+IkWTJi5H[57K8dDNjXBRFK0
+R2
+R3
+R27
+R28
+!i122 39
+L0 801 38
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_add_sub
+vEFX_DSP48_add_sub_mode
+R0
+R1
+!i10b 1
+!s100 cDhnz?cLaEciIfiC^`]iS1
+Id`[Kb7X[2IVQ[I7HAWL6`1
+R2
+R3
+R27
+R28
+!i122 39
+L0 767 33
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_add_sub_mode
+vEFX_DSP48_c_extender
+R0
+R1
+!i10b 1
+!s100 A[1PzEBA5@o=:TQ1mGgba2
+IS?YGN5aEeaIa`dRP3^gI_3
+R2
+R3
+R27
+R28
+!i122 39
+L0 661 35
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_c_extender
+vEFX_DSP48_extender
+R0
+R1
+!i10b 1
+!s100 ]H?lmB1>60alVfz6J23<F1
+I6NC8imNNb_6?20eB[6iGC2
+R2
+R3
+R27
+R28
+!i122 39
+L0 697 21
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_extender
+vEFX_DSP48_float
+R0
+R1
+!i10b 1
+!s100 [<on_mZ:fmdJA86K@:dz[0
+I4XCEN8[;;GCz>=DIA5?Pk1
+R2
+R3
+R27
+R28
+!i122 39
+L0 374 171
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_float
+vEFX_DSP48_int
+R0
+R1
+!i10b 1
+!s100 J:16kg>06J=ESG[aAVc`^2
+Iz6DF0K>jW^74g^5XFWYJB3
+R2
+R3
+R27
+R28
+!i122 39
+L0 240 133
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_int
+vEFX_DSP48_mult
+R0
+R1
+!i10b 1
+!s100 _YB5>4[ePk?AcR`M:T<M^1
+IV<hLhcbQgEEX0SS6WRa`@0
+R2
+R3
+R27
+R28
+!i122 39
+L0 602 20
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_mult
+vEFX_DSP48_mult_mode
+R0
+R1
+!i10b 1
+!s100 fiG:OVbPjWn5n6;zJ7IMe3
+IAY2@WFFYWGzBQfcX=XoZf1
+R2
+R3
+R27
+R28
+!i122 39
+L0 574 27
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_mult_mode
+vEFX_DSP48_p_extender
+R0
+R1
+!i10b 1
+!s100 I`W8hGl927:MfCbJEh13<1
+IZBHQb@f[4gn78fm^j]G4:2
+R2
+R3
+R27
+R28
+!i122 39
+L0 623 37
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_p_extender
+vEFX_DSP48_pipe
+R0
+R1
+!i10b 1
+!s100 ZGU3@:O`5hnK4_8MSbThY3
+I2BT1DDZI7cQnnS?I60^X@0
+R2
+R3
+R27
+R28
+!i122 39
+L0 546 27
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_pipe
+vEFX_DSP48_shifter
+R0
+R1
+!i10b 1
+!s100 PYCTD@hHBU6]Z<1Me0>Bd3
+I1C46A3HdWm0JSM[^hh>GT1
+R2
+R3
+R27
+R28
+!i122 39
+L0 747 19
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_shifter
+vEFX_DSP48_shifter_mode
+R0
+R1
+!i10b 1
+!s100 Jd41I@o@]F;Jzo8_EiY^W1
+IgJP=G<i7zoz7`F:9Mzgf71
+R2
+R3
+R27
+R28
+!i122 39
+L0 719 27
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@d@s@p48_shifter_mode
+vEFX_FF
+R0
+R1
+!i10b 1
+!s100 XaV`>Q=5^9oOhg;4V3a160
+IG3M`O5czXRi`2@zCUk6<e0
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ff.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ff.v
+!i122 39
+L0 17 74
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@f@f
+vEFX_FPLL_V1
+R11
+R1
+!i10b 1
+!s100 e1nCn;kCMTlzS`^7nR2Nl3
+Ik>DMPHoNM[3L1[N3<]?Wk1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_FPLL_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_FPLL_V1.v
+!i122 40
+L0 29 542
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@f@p@l@l_@v1
+vEFX_GBUFCE
+R0
+R1
+!i10b 1
+!s100 P:m_;GD10kAlAichlfTNH0
+IG[eR^gii:Kmi_D9>SM`QS0
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_gbufce.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_gbufce.v
+!i122 39
+L0 17 34
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@g@b@u@f@c@e
+vefx_glbl
+R11
+R1
+!i10b 1
+!s100 H<Nic2YIX6[nCH;hm[V3`3
+Ij]zidCMTA_WIHD9=B;5zl1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/efx_glbl.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/efx_glbl.v
+!i122 40
+L0 21 22
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+vEFX_GPIO_V1
+R11
+R1
+!i10b 1
+!s100 <;fdz2RdL>i>6GhklVkFj0
+IZ7KDT0]I@f:LjFWdZNb;c3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V1.v
+!i122 40
+L0 26 146
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@g@p@i@o_@v1
+vEFX_GPIO_V2
+R11
+R1
+!i10b 1
+!s100 Q7D4Z]o?]WcZSMObX_m9R1
+Im1WBX>l;GK_4`;RnQ9A;]2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V2.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V2.v
+!i122 40
+L0 26 160
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@g@p@i@o_@v2
+vEFX_GPIO_V3
+R11
+R1
+!i10b 1
+!s100 :Q>fM>NjHO2V`5BH9k2N12
+I2jLhJo2<3YZdP[<a_;:AD2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V3.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_GPIO_V3.v
+!i122 40
+L0 26 256
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@g@p@i@o_@v3
+vEFX_H264_V1
+R11
+R1
+!i10b 1
+!s100 gm@@UfC^849Y3fAA=Z7O51
+IGEe5]P_oGKKG3F414bZNP1
+R2
+R12
+Z29 8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_H264_V1.v
+Z30 FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_H264_V1.v
+!i122 40
+L0 19 34
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@h264_@v1
+vEFX_IBUF
+R11
+R1
+!i10b 1
+!s100 kaC3jYWV7kM78=D6e8gT`0
+IOH6:9:N8BzSblGN4=9U2>2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IBUF.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IBUF.v
+R29
+R30
+!i122 40
+Z31 L0 16 38
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@i@b@u@f
+vEFX_IDDIO
+R11
+R1
+!i10b 1
+!s100 DZLiW:BCMT<KL`V6Y@DFg0
+I6WdQ1>=k0XKXSEP^BT32c3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IDDIO.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IDDIO.v
+R29
+R30
+!i122 40
+L0 18 77
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@i@d@d@i@o
+vEFX_IO_BUF
+R11
+R1
+!i10b 1
+!s100 Fj>L[:QF;KPlHLlJ?C=zf2
+IDfEbHeHhQjM3H?g<kV:YV2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IO_BUF.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IO_BUF.v
+R29
+R30
+!i122 40
+R31
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@i@o_@b@u@f
+vEFX_IOREG
+R11
+R1
+!i10b 1
+!s100 5SzG`fUQO2KH[lIhe^Um]3
+IG0]3>k?SAKDRTc=c=[5RD1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IOREG.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IOREG.v
+R29
+R30
+!i122 40
+L0 18 72
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@i@o@r@e@g
+vEFX_IREG
+R11
+R1
+!i10b 1
+!s100 0H?3OV4e_[X``>Wc?>U5]3
+I;JzkH_d?6>;XY0H=Ch?]P2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IREG.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_IREG.v
+R29
+R30
+!i122 40
+L0 17 56
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@i@r@e@g
+vEFX_JTAG_CTRL
+R11
+R1
+!i10b 1
+!s100 `P;kRE1=NeM:Y8>VK;QZ23
+I`1meHe[DLJnJeFl8PNIP^0
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_CTRL.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_CTRL.v
+!i122 40
+L0 22 464
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@j@t@a@g_@c@t@r@l
+vEFX_JTAG_V1
+R11
+R1
+!i10b 1
+!s100 8OK@5VJ;I<VcM0<>[4L[01
+IeFTZCiIYW1aiTb>=^4hmj3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_JTAG_V1.v
+!i122 40
+L0 24 61
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@j@t@a@g_@v1
+vEFX_LUT4
+R0
+R1
+!i10b 1
+!s100 b?IAoB8b=7a[Yc0FP03S32
+I`6i_:88B_ciBOQ?d:7]^@2
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_lut4.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_lut4.v
+!i122 39
+L0 15 87
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@l@u@t4
+vEFX_LVDS_BIDIR_V2
+R11
+R1
+!i10b 1
+!s100 JO9z>4hSKoKndBX`;USU[0
+Idn`G>e?bg0PL^A_:zDe:X2
+R2
+R12
+Z32 8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_BIDIR_V2.v
+Z33 FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_BIDIR_V2.v
+!i122 40
+L0 36 249
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@b@i@d@i@r_@v2
+vEFX_LVDS_BIDIR_V2_fifo
+R11
+R1
+!i10b 1
+!s100 Z6n2_U7JXAj3HH`3ST4Qg2
+IG76fOk@YTMXkHJS;8]LDJ1
+R2
+R12
+R32
+R33
+!i122 40
+L0 286 91
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@b@i@d@i@r_@v2_fifo
+vEFX_LVDS_RX_V1
+R11
+R1
+!i10b 1
+!s100 2;Z@CPzPT2?H^D8=6d5:d2
+Ig5HBAk4kB>HW?eK`W2M<_1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V1.v
+!i122 40
+L0 29 51
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@r@x_@v1
+vEFX_LVDS_RX_V2
+R11
+R1
+!i10b 1
+!s100 9kC]K`[e=1^NbB<5lO5V;2
+I9P^LbooR?J>7zTN:HVOQG3
+R2
+R12
+Z34 8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V2.v
+Z35 FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_RX_V2.v
+!i122 40
+L0 33 168
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@r@x_@v2
+vEFX_LVDS_RX_V2_fifo
+R11
+R1
+!i10b 1
+!s100 @9^n;_5OdCZ>PYTObcZGA0
+IONOQ4CAXZ1d@2aIj;;3Ok0
+R2
+R12
+R34
+R35
+!i122 40
+L0 202 91
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@r@x_@v2_fifo
+vEFX_LVDS_TX_V1
+R11
+R1
+!i10b 1
+!s100 mmZXngHRBdQU5Z@[PI<dH3
+ITaSPaAS9QSTPOXQCzBA`o1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V1.v
+!i122 40
+L0 34 78
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@t@x_@v1
+vEFX_LVDS_TX_V2
+R11
+R1
+!i10b 1
+!s100 4=do_:bSWZR[ZbXn@4I^V3
+Ij[b<TcP6oD@:gKB<c0GTX2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V2.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_LVDS_TX_V2.v
+!i122 40
+L0 38 109
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@l@v@d@s_@t@x_@v2
+vEFX_MIPI_RX_LN_V1
+R11
+R1
+!i10b 1
+!s100 _>3VIDA0<ljMXaEb0OJj?2
+IVOhbC7WNj1Da=ii@jl3bQ0
+R2
+R12
+Z36 8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_LN_V1.v
+Z37 FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_LN_V1.v
+!i122 40
+L0 27 145
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@m@i@p@i_@r@x_@l@n_@v1
+vEFX_MIPI_RX_LN_V1_fifo
+R11
+R1
+!i10b 1
+!s100 GLoX_fF_mKPNEn<Y9@hCM3
+IBad;5KFbB7^_>8kW3U2D@1
+R2
+R12
+R36
+R37
+!i122 40
+L0 173 91
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@m@i@p@i_@r@x_@l@n_@v1_fifo
+vEFX_MIPI_RX_V1
+R11
+R1
+!i10b 1
+!s100 [d4_W^XL^35VGMIgX^AUd1
+ILZEB1?o@IoiA:m62nW6ZW2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_RX_V1.v
+!i122 40
+L0 26 27
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@m@i@p@i_@r@x_@v1
+vEFX_MIPI_TX_LN_V1
+R11
+R1
+!i10b 1
+!s100 ZFVk6ieOElzJ@]n:VE^Ua3
+IH5=5F9ER5Jf:Mk@_>zaoj1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_LN_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_LN_V1.v
+!i122 40
+L0 28 70
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@m@i@p@i_@t@x_@l@n_@v1
+vEFX_MIPI_TX_V1
+R11
+R1
+!i10b 1
+!s100 o0i>iVQHo2ILHYNF?VPYD1
+IXV@[;jOz;EFCIO2AjY>CL0
+R2
+R12
+Z38 8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_V1.v
+Z39 FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_MIPI_TX_V1.v
+!i122 40
+L0 26 24
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@m@i@p@i_@t@x_@v1
+vEFX_MULT
+R0
+R1
+!i10b 1
+!s100 V0KVRiF_:1PF9?1;^31TH2
+IQKF[OFeFRDDz`:8K7N2QC0
+R2
+R3
+Z40 8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_mult.v
+Z41 FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_mult.v
+!i122 39
+L0 24 71
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@m@u@l@t
+vEFX_OBUF
+R11
+R1
+!i10b 1
+!s100 _:oZ7fP<B?JYTz2z_<Aea1
+Ie97Qk?64h682Gh70N52C@2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OBUF.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OBUF.v
+R38
+R39
+!i122 40
+L0 13 6
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@o@b@u@f
+vEFX_ODDIO
+R11
+R1
+!i10b 1
+!s100 QJ>0n6R]jR83]NdMHfYTL0
+I`]1HeAY4i0F0U?4Kk@G1c2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_ODDIO.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_ODDIO.v
+R38
+R39
+!i122 40
+L0 17 50
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@o@d@d@i@o
+vEFX_OREG
+R11
+R1
+!i10b 1
+!s100 b[Ojd[H7@UAE[JmG2U0U]1
+Ijfi4M=nJ6A5MD^2:2_[YS2
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OREG.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OREG.v
+R38
+R39
+!i122 40
+L0 16 34
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@o@r@e@g
+vEFX_OSC_V1
+R11
+R1
+!i10b 1
+!s100 j_i<QTNh>VVk@2Zo=jMiT0
+IDg7WgK[HFF492;IgJV?2N3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V1.v
+!i122 40
+L0 16 7
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@o@s@c_@v1
+vEFX_OSC_V2
+R11
+R1
+!i10b 1
+!s100 ZUg@9TR6Q6J4O=U?^KT1h3
+I;7aJ8^zB7So`Kz7k4NOoS1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V2.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V2.v
+!i122 40
+L0 20 30
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@o@s@c_@v2
+vEFX_OSC_V3
+R11
+R1
+!i10b 1
+!s100 FF[R1l6Ab46;IO?gFJ0OZ0
+IfWKblNcJ8g<[]291EPbO40
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V3.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_OSC_V3.v
+!i122 40
+L0 20 36
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@o@s@c_@v3
+vEFX_PLL_V1
+R11
+R1
+!i10b 1
+!s100 A@]EhgC6B?K35Yo7jK?5a1
+I@kiU<6Q5:U`FbgI;kET^d1
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V1.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V1.v
+!i122 40
+L0 26 161
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@p@l@l_@v1
+vEFX_PLL_V2
+R11
+R1
+!i10b 1
+!s100 =6H=fdlZ;JNo7;^hPjPXe3
+ICD]Pm7EU^8b2aP2:`D6N50
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V2.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V2.v
+!i122 40
+L0 29 227
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@p@l@l_@v2
+vEFX_PLL_V3
+R11
+R1
+!i10b 1
+!s100 9f6VaJYP12in<H`>@MERJ2
+IA:kTmRki_h<jH1KBXL`iX3
+R2
+R12
+8H:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V3.v
+FH:/Vendors/Efinity/2025.1/pt/sim_models/verilog/EFX_PLL_V3.v
+!i122 40
+L0 29 315
+R4
+R5
+r1
+!s85 0
+31
+R6
+R16
+R15
+!i113 0
+R9
+R10
+n@e@f@x_@p@l@l_@v3
+vEFX_RAM10
+R0
+R1
+!i10b 1
+!s100 dP8;i3j`9CI?58X_]>?Q33
+I;lfncJQzYi379R@OBcNOi3
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram10.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram10.v
+!i122 39
+L0 36 384
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@r@a@m10
+vEFX_RAM_10K
+R0
+R1
+!i10b 1
+!s100 OWk68zHj0]Xe]ZdNV[zg@3
+I@MGI]zgDa4hPo9[2dAF5Z3
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_10k.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_10k.v
+!i122 39
+L0 36 270
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@r@a@m_10@k
+vEFX_RAM_5K
+R0
+R1
+!i10b 1
+!s100 Q5KkjGQoDXKW`eT^coBaF1
+IXkIMm5:cLeGZWQ@7m>Y=21
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_5k.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_ram_5k.v
+!i122 39
+L0 36 230
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@r@a@m_5@k
+vEFX_SRL8
+R0
+R1
+!i10b 1
+!s100 ;0fGVo_^gHX4YGdcOKd8h0
+Io]`@2B[P3odEC`4c5Xi[j0
+R2
+R3
+8H:/Vendors/Efinity/2025.1/sim_models/verilog/efx_srl8.v
+FH:/Vendors/Efinity/2025.1/sim_models/verilog/efx_srl8.v
+!i122 39
+L0 17 52
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@e@f@x_@s@r@l8
+vf_mulAdd
+R0
+R1
+!i10b 1
+!s100 ibBca1S@oOJ^dRjSiZoZ=0
+I3BVF0`eII0Q_D9B6W7RJY1
+R2
+R3
+R27
+R28
+!i122 39
+L0 840 554
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+nf_mul@add
+vfp_fmt_conv
+R0
+R1
+!i10b 1
+!s100 FNhHN7nWkKmn<FT`?h2NZ2
+I<l4]VgS07Lig8Ic4zX]Hd3
+R2
+R3
+R27
+R28
+!i122 39
+L0 1395 118
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+vINIT_MULT_FF
+R0
+R1
+!i10b 1
+!s100 aX?`DC6j8nc6[eM3^Zfaj2
+I[gjnzCWDFInCD3iAEhfXH2
+R2
+R3
+R40
+R41
+!i122 39
+L0 96 73
+R4
+R5
+r1
+!s85 0
+31
+R6
+R7
+R8
+!i113 0
+R9
+R10
+n@i@n@i@t_@m@u@l@t_@f@f

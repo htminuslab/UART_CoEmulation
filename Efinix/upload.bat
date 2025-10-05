@@ -1,0 +1,1 @@
+..\..\Efinix_T20_Dev_Board\EfinixLoader\Efinixloader -com 5 aes_coemu.hex

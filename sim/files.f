@@ -1,0 +1,19 @@
+# RTL files
+../rtl/dkeylogic_rtl.vhd
+../rtl/keymem_struct.vhd
+../rtl/ekeylogic_rtl.vhd
+../rtl/ekeyfsm_fsm.vhd
+../rtl/aes_keygen_struct.vhd
+../rtl/enclogic_rtl11.vhd
+../rtl/aes_fsm_fsm.vhd
+../rtl/aes_encdec_struct.vhd
+../rtl/FSb_table.vhd
+../rtl/Reverse_Table.vhd
+../rtl/RSb_table.vhd
+../rtl/Forward_Table.vhd
+../rtl/aes_lut_struct.vhd
+../rtl/aes_ecb_top.vhd
+
+# TestBench
+AES_top_tester_behaviour.vhd
+aes_ecb_top_tb_struct.vhd

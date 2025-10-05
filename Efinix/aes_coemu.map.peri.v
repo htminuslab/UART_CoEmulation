@@ -1,0 +1,42 @@
+// Efinix verilog description of module AES_ecb_coemu
+// Date : Sep 29 2025  16:21
+// Copyright (C) 2013-2025 Efinix Inc. All rights reserved.
+
+module AES_ecb_coemu (CLK, ENCDEC, RX, RESETN, TX, LED1, LED2, LED3);
+    input CLK;
+    input ENCDEC;
+    input RX;
+    input RESETN;
+    output TX;
+    output LED1;
+    output LED2;
+    output LED3;
+
+
+    \AES_ecb_coemu~core  \AES_ecb_coemu~core~inst  (.\EFX_PLL_V2_inst~CLKOUT0 (\EFX_PLL_V2_inst~CLKOUT0 ), .\EFX_PLL_V2_inst~LOCKED (\EFX_PLL_V2_inst~LOCKED ), .\EFX_PLL_V2_inst~RSTN (\EFX_PLL_V2_inst~RSTN ), .CLK(\CLK~EFX_IBUF~O ), .ENCDEC(\ENCDEC~EFX_IBUF~O ), .RX(\RX~EFX_IBUF~O ), .RESETN(\RESETN~EFX_IBUF~O ), .TX(\TX~EFX_OBUF~I ), .LED1(\LED1~EFX_OBUF~I ), .LED2(\LED2~EFX_OBUF~I ), .LED3(\LED3~EFX_OBUF~I ));
+    EFX_PLL_V2 EFX_PLL_V2_inst (.RSTN(\EFX_PLL_V2_inst~RSTN ), .FBK(1'b0), .CLKIN({1'b0, 1'b0, 1'b0, \CLK~EFX_IBUF~O }), .CLKSEL({1'b0, 1'b0}), .CLKOUT0(\EFX_PLL_V2_inst~CLKOUT0 ), .CLKOUT1(), .CLKOUT2(), .LOCKED(\EFX_PLL_V2_inst~LOCKED )) /* EFX_ATTRIBUTE_CELL_NAME=EFX_PLL_V2, M=86, N=1, O=1, CLKOUT0_DIV=35, CLKOUT1_DIV=2, CLKOUT2_DIV=2, CLKOUT0_PHASE=0, CLKOUT1_PHASE=0, CLKOUT2_PHASE=0, REFCLK_FREQ=12.000000 */ ;
+    defparam EFX_PLL_V2_inst.N = 1;
+    defparam EFX_PLL_V2_inst.M = 86;
+    defparam EFX_PLL_V2_inst.O = 1;
+    defparam EFX_PLL_V2_inst.CLKOUT0_DIV = 35;
+    defparam EFX_PLL_V2_inst.CLKOUT1_DIV = 2;
+    defparam EFX_PLL_V2_inst.CLKOUT2_DIV = 2;
+    defparam EFX_PLL_V2_inst.CLKOUT0_PHASE = 0;
+    defparam EFX_PLL_V2_inst.CLKOUT1_PHASE = 0;
+    defparam EFX_PLL_V2_inst.CLKOUT2_PHASE = 0;
+    defparam EFX_PLL_V2_inst.FEEDBACK_CLK = "INTERNAL";
+    defparam EFX_PLL_V2_inst.FEEDBACK_MODE = "INTERNAL";
+    defparam EFX_PLL_V2_inst.REFCLK_FREQ = 12.000000;
+    EFX_IBUF \CLK~EFX_IBUF  (.I(CLK), .O(\CLK~EFX_IBUF~O )) /* EFX_ATTRIBUTE_CELL_NAME=EFX_IBUF, PULL_OPTION="NONE" */ ;
+    defparam \CLK~EFX_IBUF .PULL_OPTION = "NONE";
+    EFX_IBUF \ENCDEC~EFX_IBUF  (.I(ENCDEC), .O(\ENCDEC~EFX_IBUF~O )) /* EFX_ATTRIBUTE_CELL_NAME=EFX_IBUF, PULL_OPTION="NONE" */ ;
+    defparam \ENCDEC~EFX_IBUF .PULL_OPTION = "NONE";
+    EFX_IBUF \RX~EFX_IBUF  (.I(RX), .O(\RX~EFX_IBUF~O )) /* EFX_ATTRIBUTE_CELL_NAME=EFX_IBUF, PULL_OPTION="NONE" */ ;
+    defparam \RX~EFX_IBUF .PULL_OPTION = "NONE";
+    EFX_IBUF \RESETN~EFX_IBUF  (.I(RESETN), .O(\RESETN~EFX_IBUF~O )) /* EFX_ATTRIBUTE_CELL_NAME=EFX_IBUF, PULL_OPTION="NONE" */ ;
+    defparam \RESETN~EFX_IBUF .PULL_OPTION = "NONE";
+    EFX_OBUF \TX~EFX_OBUF  (.I(\TX~EFX_OBUF~I ), .O(TX)) /* EFX_ATTRIBUTE_CELL_NAME=EFX_OBUF */ ;
+    EFX_OBUF \LED1~EFX_OBUF  (.I(\LED1~EFX_OBUF~I ), .O(LED1)) /* EFX_ATTRIBUTE_CELL_NAME=EFX_OBUF */ ;
+    EFX_OBUF \LED2~EFX_OBUF  (.I(\LED2~EFX_OBUF~I ), .O(LED2)) /* EFX_ATTRIBUTE_CELL_NAME=EFX_OBUF */ ;
+    EFX_OBUF \LED3~EFX_OBUF  (.I(\LED3~EFX_OBUF~I ), .O(LED3)) /* EFX_ATTRIBUTE_CELL_NAME=EFX_OBUF */ ;
+endmodule// AES_ecb_coemu
